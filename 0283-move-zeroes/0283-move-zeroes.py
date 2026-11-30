@@ -5,6 +5,7 @@ class Solution(object):
         :rtype: None Do not return anything, modify nums in-place instead.
         """
 
+        # find 0 keep l on 0 move r to next swap
         l, r = 0, 0
 
         while r < len(nums):
