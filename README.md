@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/dongvo1/leetcode-submissions/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/dongvo1/leetcode-submissions/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/dongvo1/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/dongvo1/leetcode-submissions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/dongvo1/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/dongvo1/leetcode-submissions/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/dongvo1/leetcode-submissions/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/dongvo1/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dongvo1/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/dongvo1/leetcode-submissions/tree/master/0268-missing-number) |
@@ -79,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/dongvo1/leetcode-submissions/tree/master/0735-asteroid-collision) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/dongvo1/leetcode-submissions/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
