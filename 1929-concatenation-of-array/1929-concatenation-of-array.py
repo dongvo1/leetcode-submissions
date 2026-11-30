@@ -5,9 +5,8 @@ class Solution(object):
         :rtype: List[int]
         """
 
-        ans = []
+        ans = [0] * (2 * len(nums))
         for i in range(len(nums)):
-            ans.append(nums[i])
-        for i in range(len(nums)):
-            ans.append(nums[i])
+            ans[i] = nums[i]
+            ans[i + len(nums)] = nums[i]
         return ans
