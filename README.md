@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/dongvo1/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0735-asteroid-collision](https://github.com/dongvo1/leetcode-submissions/tree/master/0735-asteroid-collision) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/dongvo1/leetcode-submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1929-concatenation-of-array](https://github.com/dongvo1/leetcode-submissions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/dongvo1/leetcode-submissions/tree/master/0735-asteroid-collision) |
+| [1929-concatenation-of-array](https://github.com/dongvo1/leetcode-submissions/tree/master/1929-concatenation-of-array) |
 ## Quicksort
 |  |
 | ------- |
