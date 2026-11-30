@@ -5,7 +5,6 @@ class Solution(object):
         :rtype: bool
         """
         
-                
         vis = set()
 
         for i in nums:
