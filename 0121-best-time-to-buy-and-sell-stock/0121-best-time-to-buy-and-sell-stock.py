@@ -13,6 +13,6 @@ class Solution(object):
                 profit = prices[r] - prices[l]
                 maxProfit = max(profit, maxProfit)
             else:
-                l = r
+                l = r          # force left to move when r not greater than
         
         return maxProfit
