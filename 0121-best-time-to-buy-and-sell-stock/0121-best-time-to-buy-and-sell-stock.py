@@ -5,10 +5,10 @@ class Solution(object):
         :rtype: int
         """
 
-        l, r = 0, 1
+        l = 0
         cur = 0
 
-        while r < len(prices):
+        for r in range(1, len(prices)):
             if prices[l] < prices[r]:                  # could be a buy lets find profit
                 cur = max(prices[r] - prices[l], cur)  
             else:
