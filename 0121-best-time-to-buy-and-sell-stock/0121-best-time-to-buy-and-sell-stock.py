@@ -12,9 +12,7 @@ class Solution(object):
             if prices[l] < prices[r]:                  # could be a buy lets find profit
                 cur = max(prices[r] - prices[l], cur)  
             else:
-                l = r    # if l is greater than meaning move l because we need to find a different buy
-            r += 1
-        
+                l = r    # if l is greater than meaning move l because we need to find a different buy 
         return cur
 
 
