@@ -5,21 +5,19 @@ class Solution(object):
         :rtype: int
         """
 
-        # find best day to sell (largest profit)
-        # find best day to buy (lowest cost)
-
         l, r = 0, 1
-        curProfit = 0
+        cur = 0
 
         while r < len(prices):
-            if prices[l] < prices[r]:
-                curProfit = max(prices[r] - prices[l], curProfit)
-            else: 
-                l = r
+            if prices[l] < prices[r]:                  # could be a buy lets find profit
+                cur = max(prices[r] - prices[l], cur)  
+            else:
+                l = r    # if l is greater than meaning move l because we need to find a different buy
             r += 1
+        
+        return cur
 
-        return curProfit
 
-                
+
 
         
