@@ -6,26 +6,18 @@ class Solution(object):
         :rtype: float
         """
         
-        # sliding window
-        # find avg in the window of k 
-        # slide window
-        # keep track of max avg
-
-        l, r = 0, k
-        curSum = sum(nums[:k])  # cur sum window
+        l = 0
+        curSum = sum(nums[:k])
         maxSum = curSum
 
-        while r < len(nums):
+        for r in range(k, len(nums)):
             curSum += nums[r]
             curSum -= nums[l]
 
-            maxSum = max(maxSum, curSum)
+            maxSum = max(curSum, maxSum)
 
             l += 1
-            r += 1
-        
         return float(maxSum) / k
-
 
 
 
