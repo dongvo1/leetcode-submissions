@@ -4,8 +4,8 @@ class Solution(object):
         :type prices: List[int]
         :rtype: int
         """
-
-        l = 0
+        
+        l = 0   
         maxProfit = 0
 
         for r in range(1,len(prices)):
@@ -16,8 +16,3 @@ class Solution(object):
                 l = r
         
         return maxProfit
-            
-
-
-            
-        
