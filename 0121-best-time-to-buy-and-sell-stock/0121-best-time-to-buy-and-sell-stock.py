@@ -5,14 +5,16 @@ class Solution(object):
         :rtype: int
         """
         
-        l = 0   
+        l = 0
         maxProfit = 0
 
-        for r in range(1,len(prices)):
+        # 8 7 6 5 4 3 1 9
+
+        for r in range(1, len(prices)):
             if prices[r] > prices[l]:
                 profit = prices[r] - prices[l]
                 maxProfit = max(profit, maxProfit)
             else:
-                l = r          # force left to move when r not greater than
-        
+                l = r
+
         return maxProfit
