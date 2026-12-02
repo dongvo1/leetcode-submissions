@@ -9,6 +9,8 @@ class Solution(object):
         maxProfit = 0
 
         # 8 7 6 5 4 3 1 9
+        # l r
+        #   l r 
 
         for r in range(1, len(prices)):
             if prices[r] > prices[l]:
@@ -16,5 +18,4 @@ class Solution(object):
                 maxProfit = max(profit, maxProfit)
             else:
                 l = r
-
         return maxProfit
