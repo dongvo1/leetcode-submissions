@@ -6,19 +6,17 @@ class Solution(object):
         :rtype: float
         """
         
-        l = 0
         curSum = sum(nums[:k])
+        l = 0
         maxSum = curSum
 
         for r in range(k, len(nums)):
             curSum += nums[r]
             curSum -= nums[l]
-
             maxSum = max(curSum, maxSum)
 
             l += 1
-        return float(maxSum) / k
 
+        return  float(maxSum) / k
 
-
-
+            
