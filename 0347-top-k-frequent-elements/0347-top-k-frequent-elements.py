@@ -6,6 +6,7 @@ class Solution(object):
         :rtype: List[int]
         """
         
+
         kdict = defaultdict(int)
 
         for i in nums:
@@ -19,5 +20,4 @@ class Solution(object):
         ans = []
         for i in range(k):
             ans.append(arr[i][1])
-        
         return ans
