@@ -8,14 +8,13 @@ class Solution(object):
 
         curSum = sum(nums[:k])
         maxSum = curSum
-        l = 0
+        l = 0 
 
-        for r in range(k,len(nums)):
+        for r in range(k, len(nums)):
             curSum += nums[r]
             curSum -= nums[l]
             maxSum = max(curSum, maxSum)
             l += 1
+
         return float(maxSum) / k
-
-
         
