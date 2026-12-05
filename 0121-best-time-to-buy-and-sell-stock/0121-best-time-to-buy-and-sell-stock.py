@@ -4,13 +4,8 @@ class Solution(object):
         :type prices: List[int]
         :rtype: int
         """
-        
         l = 0
         maxProfit = 0
-
-        # 8 7 6 5 4 3 1 9
-        # l r
-        #   l r 
 
         for r in range(1, len(prices)):
             if prices[r] > prices[l]:
@@ -19,3 +14,4 @@ class Solution(object):
             else:
                 l = r
         return maxProfit
+        
