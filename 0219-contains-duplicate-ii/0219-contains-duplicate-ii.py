@@ -17,4 +17,5 @@ class Solution(object):
                 return True
             window.add(nums[r])
         return False
+
         
